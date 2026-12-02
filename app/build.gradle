@@ -1,5 +1,4 @@
 plugins { id 'com.android.application' }
-
 android {
     namespace 'com.rifat.ultimatecustomizer'
     compileSdk 35
